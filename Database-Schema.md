@@ -1,3 +1,4 @@
+# Database Schema 
 **The selected database is a <u>MySQL</u> database:**
 
 ### <u>Tables</u>
@@ -6,7 +7,7 @@
 | --------- | ------------------------- | --------------------  |
 | id        | CHAR(36)                  | Primary-Key (UUID)    | 
 | username  | VARCHAR(50)               | Unique                | 
-| password  | VARCHAR(255)              |                       |
+| password  | VARCHAR(60)               |                       |
 | first_name| VARCHAR(50)               |                       |
 | last_name | VARCHAR(50)               |                       |
 | email     | VARCHAR(100)              | Unique                |
@@ -45,7 +46,7 @@
 | id          | CHAR(36)     | Primary Key (UUID)           |
 | workspace_id| CHAR(36)     | Foreign Key → workspaces(id) |
 | name        | VARCHAR(100) |                              |
-| color       | VARCHAR(20)  |                              |
+| color       | VARCHAR(7)   | HEX-Code for e.g. #123456  |
 | description | TEXT         |                              |
 
 #### <mark>tasks</mark>
@@ -57,8 +58,8 @@
 | description         | TEXT                                                    |                                 |
 | status              | ENUM('NOT_STARTED','IN_PROGRESS','PENDING','FINISHED')  | Default 'NOT_STARTED'           |
 | priority            | ENUM('HIGH','MEDIUM','LOW')                             | Default 'LOW'                   |
-| starting_timestamp  | TIMESTAMP                                               |                                 |
-| ending_timestamp    | TIMESTAMP                                               |                                 |
+| starting_timestamp  | DATETIME                                               |                                 |
+| ending_timestamp    | DATETIME                                               |                                 |
 | owner_id            | CHAR(36)                                                | Foreign Key → users(id)         |
 | is_favorite         | BOOLEAN                                                 | Default false                   |
 
@@ -74,4 +75,5 @@
 | starting_timestamp  | DATETIME                                                |                                 |
 | ending_timestamp    | DATETIME                                                |                                 |
 
+### <u>ERD (Entity Relational Diagram)</u>
 <img src="https://i.postimg.cc/SKNXqRvs/ERD.png" alt="ERD"/>
