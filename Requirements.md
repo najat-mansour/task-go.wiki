@@ -1,3 +1,4 @@
+# Requirements 
 **<u>TaskGo</u>** is a task management <u>Back-End REST API</u> developed in <u>Spring-Boot</u> framework that allows you to manage your tasks. 
 
 ### <u>Register (Sign Up)</u> 
@@ -15,6 +16,7 @@
 * Both **username** and **email** must be unique. 
 * The system records the **creation date** for each user account. 
 * The **password** must be at least <u>8-characters</u> and contains at least <u>one capital-letter</u>, <u>one small-letter</u>, <u>one digit</u> and <u>one special character</u>. 
+* The **password** must be encrypted using <u>BCrypt</u>.
 * An **email verification** is required by entering <u>4-digit code</u> sent via the user's email. 
 
 ### <u>Login</u> 
@@ -27,7 +29,6 @@
 
 ### <u>Editing Personal Information</u>
 **The user can edit his/her personal information:**
-* password
 * password 
 * name (first name, last name)
 * birthdate
@@ -67,7 +68,7 @@
 
 **NOTEs:**
 * The system generates an **UUID** for each task. 
-* The user add any task to the favorite ones. 
+* The user can add any task to the favorite ones. 
 * The user can edit, delete and filter based on any field his/her tasks. 
 
 ### <u>Sub-Tasks</u>
@@ -78,7 +79,7 @@
 * priority (HIGH, MEDIUM, LOW)
 * starting timestamp 
 * ending timestamp 
-* group 
+* task 
 
 **NOTEs:**
 * The system generates an **UUID** for each sub-task. 
@@ -92,4 +93,4 @@
 ### <u>Other Requirements</u>
 **The system handles also the following requirements:**
 * Adding logging messages in both the terminal and a log file. 
-* Enable all the actuators
+* Enable all the actuators.
