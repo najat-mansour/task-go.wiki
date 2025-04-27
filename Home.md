@@ -1,4 +1,3 @@
-# TaskGo
 A Task Management **RESTful API** developed in **Spring-Boot framework** for managing your tasks.
 
 ### <u>More About The Project</u>
