@@ -1,4 +1,3 @@
-# Code Architecture 
 **The project follows the standard Spring-Boot REST APIs architecture as the following:**
 
 ### <u>Production Code</u>
