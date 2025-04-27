@@ -1,4 +1,3 @@
-# Database Schema 
 **The selected database is a <u>MySQL</u> database:**
 
 ### <u>Tables</u>
