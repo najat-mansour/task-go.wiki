@@ -1,4 +1,3 @@
-# Requirements 
 **<u>TaskGo</u>** is a task management <u>Back-End REST API</u> developed in <u>Spring-Boot</u> framework that allows you to manage your tasks. 
 
 ### <u>Register (Sign Up)</u> 
