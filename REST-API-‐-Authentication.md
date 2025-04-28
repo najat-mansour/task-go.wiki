@@ -1,5 +1,3 @@
-# Authentication
-
 ## <mark>Registration (Sign Up)</mark>
 
 ### **Endpoint**
