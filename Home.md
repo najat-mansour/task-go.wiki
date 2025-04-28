@@ -8,7 +8,7 @@ It is the final project during my **Back-End training** at **ASAL Technologies**
 * Requirements
 * Database Schema
 * REST API Endpoints 
-* Code Architecture 
+* Code Architecture [(Press Here)](https://github.com/najat-mansour/task-go/wiki/Code-Architecture)
 * Dependencies 
 
 ### <u>Prerequisites</u>
