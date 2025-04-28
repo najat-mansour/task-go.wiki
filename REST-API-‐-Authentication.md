@@ -48,7 +48,6 @@ POST /task-go/v1/auth/register
   "error": "Username or email already exists."
 }
 ```
-<hr/>
 
 ## <mark>Login</mark>
 
@@ -81,7 +80,6 @@ POST /task-go/v1/auth/login
 }
 
 ```
-<hr/>
 
 ## <mark>Email Verification</mark>
 
