@@ -98,7 +98,6 @@ POST /task-go/v1/auth/email-verification
 #### ✅ 200 OK
 ```json
 {
-  "message": "Verification code sent successfully.",
   "code": "1234"
 }
 ```
