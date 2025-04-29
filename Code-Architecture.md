@@ -7,7 +7,8 @@
 * **Constants**
     * Enums 
     * Other Application Constants such as URIs. 
-* **Exceptions** 
+* **Exceptions**
+* **Utilities** 
 * **Repositories** 
 * **Services**
 * **Controllers** 
