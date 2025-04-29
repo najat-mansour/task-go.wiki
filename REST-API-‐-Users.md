@@ -1,0 +1,237 @@
+## <mark>Update User Information</mark>
+
+### **Endpoint**
+```http
+PATCH /task-go/v1/users/{id}
+```
+
+### **Request Headers**
+| Header        | Value              |
+|---------------|--------------------|
+| Authorization | Bearer `<JWT>`     |
+
+### **Path Parameters**
+| Parameter | Type   | Description            |
+|-----------|--------|------------------------|
+| `id`      | string | UUID of the user       |
+
+### **Request Body**
+You can send **any subset** of the editable fields.
+
+```json
+{
+  "password": "Najat#Mansour28",
+  "firstName": "Najat",
+  "lastName": "Mansour",
+  "birthdate": "2003-01-28",
+  "gender": "FEMALE",
+  "address": {
+    "country": "Palestine",
+    "city": "Nablus",
+    "town": "",
+    "street": ""
+  }
+}
+```
+
+### **Possible Responses**
+
+#### ✅ 200 OK
+```json
+{
+  "message": "User information updated successfully."
+}
+```
+
+#### ⚠️ 400 Bad Request
+```json
+{
+  "error": "Invalid input format."
+}
+```
+
+#### ⚠️ 400 Bad Request
+```json
+{
+  "error": "Weak Password."
+}
+```
+
+#### 🔐 401 Unauthorized
+```json
+{
+  "error": "Unauthorized. Token missing or invalid."
+}
+```
+
+#### 🚫 404 Not Found
+```json
+{
+  "error": "User not found."
+}
+```
+
+## <mark>Get All Users</mark>
+
+### **Endpoint**
+```http
+GET /task-go/v1/users
+```
+
+### **Request Headers**
+| Header        | Value            |
+|---------------|------------------|
+| Authorization | Bearer `<JWT>`   |
+
+
+### **Possible Responses**
+
+#### ✅ 200 OK
+```json
+[
+    {
+        "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
+        "username": "najat-mansour",
+        "email": "mansournajat7@gmail.com",
+        "firstName": "Najat",
+        "lastName": "Mansour",
+        "birthdate": "2003-01-28",
+        "gender": "FEMALE",
+        "createdAt": "2025-04-28 13:30:22"
+    },
+    ...
+]
+```
+
+#### 🔐 401 Unauthorized
+```json
+{
+  "error": "Unauthorized. Token missing or invalid."
+}
+```
+
+## <mark>Get User by Username</mark>
+
+### **Endpoint**
+```http
+GET /task-go/v1/users/username/{username}
+```
+
+### **Request Headers**
+| Header        | Value            |
+|---------------|------------------|
+| Authorization | Bearer `<JWT>`   |
+
+### **Possible Responses**
+
+#### ✅ 200 OK
+```json
+{
+    "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
+    "username": "najat-mansour",
+    "email": "mansournajat7@gmail.com",
+    "firstName": "Najat",
+    "lastName": "Mansour",
+    "birthdate": "2003-01-28",
+    "gender": "FEMALE",
+    "createdAt": "2025-04-28 13:30:22"
+}
+```
+
+#### 🔐 401 Unauthorized
+```json
+{
+  "error": "Unauthorized. Token missing or invalid."
+}
+```
+
+#### ❌ 404 Not Found
+```json
+{
+  "error": "User not found with this username."
+}
+```
+
+## <mark>Get User by ID</mark>
+
+### **Endpoint**
+```http
+GET /task-go/v1/users/id/{userId}
+```
+
+### **Request Headers**
+| Header        | Value            |
+|---------------|------------------|
+| Authorization | Bearer `<JWT>`   |
+
+### **Possible Responses**
+
+#### ✅ 200 OK
+```json
+{
+    "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
+    "username": "najat-mansour",
+    "email": "mansournajat7@gmail.com",
+    "firstName": "Najat",
+    "lastName": "Mansour",
+    "birthdate": "2003-01-28",
+    "gender": "FEMALE",
+    "createdAt": "2025-04-28 13:30:22"
+}
+```
+
+#### 🔐 401 Unauthorized
+```json
+{
+  "error": "Unauthorized. Token missing or invalid."
+}
+```
+
+#### ❌ 404 Not Found
+```json
+{
+  "error": "User not found."
+}
+```
+
+## <mark>Get User by Email</mark>
+
+### **Endpoint**
+```http
+GET /task-go/v1/users/email/{email}
+```
+
+### **Request Headers**
+| Header        | Value            |
+|---------------|------------------|
+| Authorization | Bearer `<JWT>`   |
+
+### **Possible Responses**
+
+#### ✅ 200 OK
+```json
+{
+    "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
+    "username": "najat-mansour",
+    "email": "mansournajat7@gmail.com",
+    "firstName": "Najat",
+    "lastName": "Mansour",
+    "birthdate": "2003-01-28",
+    "gender": "FEMALE",
+    "createdAt": "2025-04-28 13:30:22"
+}
+```
+
+#### 🔐 401 Unauthorized
+```json
+{
+  "error": "Unauthorized. Token missing or invalid."
+}
+```
+
+#### ❌ 404 Not Found
+```json
+{
+  "error": "User not found with this email."
+}
+```
