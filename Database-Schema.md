@@ -29,7 +29,7 @@
 | ----------- | ------------ | ---------------------- |
 | id          | CHAR(36)     | Primary Key (UUID)     |
 | user_id     | CHAR(36)     | Foreign Key → users(id)|
-| name        | VARCHAR(100) | Unique                 |
+| name        | VARCHAR(100) |                        |
 | description | TEXT         |                        |
 
 #### <mark>workspaces_users</mark>
