@@ -91,5 +91,9 @@
 
 ### <u>Other Requirements</u>
 **The system handles also the following requirements:**
+* The user will be notified via his/her email when:
+    * Another user added his/her to a workspace. 
+    * Another user assign a task to his/her. 
+* The users can rate the application (in the future) out of 5. 
 * Adding logging messages in both the terminal and a log file. 
 * Enable all the actuators.
