@@ -13,6 +13,7 @@
 | birthdate | DATE                      |                       |    
 | gender    | ENUM('MALE', 'FEMALE')    |                       |
 | created_at| DATETIME                  |                       |
+| app_rate  | TINYINT UNSIGNED          | BETWEEN 1 AND 5       | 
 
 #### <mark>addresses</mark>
 | Field      | Data Type                 | Notes                  |
@@ -75,4 +76,4 @@
 | ending_timestamp    | DATETIME                                                |                                 |
 
 ### <u>ERD (Entity Relational Diagram)</u>
-<img src="https://i.postimg.cc/SKNXqRvs/ERD.png" alt="ERD"/>
+<img src="https://i.postimg.cc/TPZ9PLc6/ERD.png" alt="ERD"/>
