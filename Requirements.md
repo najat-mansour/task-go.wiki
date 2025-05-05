@@ -9,6 +9,7 @@
 * birthdate
 * address (country, city, town, street)
 * gender 
+* image 
 
 **NOTEs:** 
 * The system generates an **UUID** for each user.
@@ -17,6 +18,7 @@
 * The **password** must be at least <u>8-characters</u> and contains at least <u>one capital-letter</u>, <u>one small-letter</u>, <u>one digit</u> and <u>one special character</u>. 
 * The **password** must be encrypted using <u>BCrypt</u>.
 * An **email verification** is required by entering <u>4-digit code</u> sent via the user's email. 
+* The **user images** will be stored either in a <u>folder in the server side</u> or on a <u>cloud service such as AWS S3</u>. 
 
 ### <u>Login</u> 
 **The user can login using his/her credentials:**
@@ -95,5 +97,8 @@
     * Another user added his/her to a workspace. 
     * Another user assign a task to his/her. 
 * The users can rate the application out of 5. 
+* The user can get a statistics about his/her usage such as: 
+    * Number of workspaces, groups, tasks and sub-tasks. 
+    * Number of members per each workspace. 
 * Adding logging messages in both the terminal and a log file. 
 * Enable all the actuators.
