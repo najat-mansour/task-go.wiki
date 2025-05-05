@@ -1,5 +1,3 @@
-# Workspaces
-
 ## <mark>Create Workspace</mark>
 
 ### **Endpoint**
