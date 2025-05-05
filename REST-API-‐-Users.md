@@ -16,8 +16,6 @@ PATCH /task-go/v1/users/{id}
 | `id`      | string | UUID of the user       |
 
 ### **Request Body**
-You can send **any subset** of the editable fields.
-
 ```json
 {
   "password": "Najat#Mansour28",
@@ -33,6 +31,7 @@ You can send **any subset** of the editable fields.
   }
 }
 ```
+> All fields are optional.
 
 ### **Possible Responses**
 
