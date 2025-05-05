@@ -17,6 +17,7 @@
 * The system records the **creation date** for each user account. 
 * The **password** must be at least <u>8-characters</u> and contains at least <u>one capital-letter</u>, <u>one small-letter</u>, <u>one digit</u> and <u>one special character</u>. 
 * The **password** must be encrypted using <u>BCrypt</u>.
+* The user can handle **forget password** case by <u>receiving a new password via his/her email</u>. 
 * An **email verification** is required by entering <u>4-digit code</u> sent via the user's email. 
 * The **user images** will be stored either in a <u>folder in the server side</u> or on a <u>cloud service such as AWS S3</u>. 
 
