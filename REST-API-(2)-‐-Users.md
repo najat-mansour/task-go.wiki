@@ -14,9 +14,9 @@ PATCH /task-go/v1/users/{id}
 
 ### **Path Parameters**
 
-| Parameter | Type   | Description      |
-| --------- | ------ | ---------------- |
-| `id`      | string | UUID of the user |
+| Parameter | Type   | Description                     |
+| --------- | ------ | ------------------------------- |
+| `id`      | string | UUID of the user to be updated. |
 
 ### **Request Body**
 
@@ -36,7 +36,6 @@ PATCH /task-go/v1/users/{id}
   "app_rate": 5
 }
 ```
-
 > All fields are optional.
 
 ### **Possible Responses**
@@ -138,6 +137,12 @@ GET /task-go/v1/users/id/{userId}
 | ------------- | -------------- |
 | Authorization | Bearer `<JWT>` |
 
+### **Path Parameters**
+
+| Parameter | Type   | Description       |
+| --------- | ------ | ----------------- |
+| `userId`  | string | UUID of the user. |
+
 ### **Possible Responses**
 
 #### ✅ 200 OK
@@ -186,6 +191,12 @@ GET /task-go/v1/users/username/{username}
 | ------------- | -------------- |
 | Authorization | Bearer `<JWT>` |
 
+### **Path Parameters**
+
+| Parameter  | Type   | Description                   |
+| ---------- | ------ | ----------------------------- |
+| `username` | string | Username of the user to find. |
+
 ### **Possible Responses**
 
 #### ✅ 200 OK
@@ -233,6 +244,12 @@ GET /task-go/v1/users/email/{email}
 | Header        | Value          |
 | ------------- | -------------- |
 | Authorization | Bearer `<JWT>` |
+
+### **Path Parameters**
+
+| Parameter | Type   | Description        |
+| --------- | ------ | ------------------ |
+| `email`   | string | Email of the user. |
 
 ### **Possible Responses**
 
