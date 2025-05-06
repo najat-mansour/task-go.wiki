@@ -99,7 +99,7 @@
     * Another user assign a task to his/her. 
 * The users can rate the application out of 5. 
 * The user can get a statistics about his/her usage such as: 
-    * Number of workspaces, groups, tasks and sub-tasks. 
-    * Number of members per each workspace. 
+    * Number of workspaces he/she created as well as joined to.
+    * Number of tasks he/she created or assigned to.
 * Adding logging messages in both the terminal and a log file. 
 * Enable all the actuators.
