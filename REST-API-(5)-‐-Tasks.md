@@ -1,4 +1,4 @@
-## Create Task
+## <mark>Create Task</mark>
 
 ### **Endpoint**
 
@@ -59,7 +59,7 @@ POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks
 }
 ```
 
-## Update Task
+## <mark>Update Task</mark>
 
 ### **Endpoint**
 
@@ -127,7 +127,7 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
 }
 ```
 
-## Delete Task
+## <mark>Delete Task</mark>
 
 ### **Endpoint**
 
@@ -175,7 +175,7 @@ DELETE /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
 }
 ```
 
-## Get Task by ID
+## <mark>Get Task by ID</mark>
 
 ### **Endpoint**
 
