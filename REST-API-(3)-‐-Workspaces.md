@@ -1,4 +1,4 @@
-## Create Workspace
+## <mark>Create Workspace</mark>
 
 ### **Endpoint**
 
@@ -47,7 +47,7 @@ POST /task-go/v1/workspaces
 }
 ```
 
-## Update Workspace Info
+## <mark>Update Workspace Info</mark>
 
 ### **Endpoint**
 
@@ -103,8 +103,9 @@ PATCH /task-go/v1/workspaces/{workspaceId}
 {
   "error": "Workspace not found with this ID."
 }
+```
 
-## Get All Workspaces for a User
+## <mark>Get All Workspaces for a User</mark>
 
 ### **Endpoint**
 
@@ -196,9 +197,9 @@ GET /task-go/v1/users/{userId}/workspaces
 {
   "error": "User not found."
 }
-``` 
+```
 
-## Get Workspace by ID
+## <mark>Get Workspace by ID</mark>
 
 ### **Endpoint**
 
@@ -293,7 +294,7 @@ GET /task-go/v1/workspaces/{workspaceId}
 ```
 
 
-## Delete Workspace
+## <mark>Delete Workspace</mark>
 
 ### **Endpoint**
 
@@ -339,7 +340,7 @@ DELETE /task-go/v1/workspaces/{workspaceId}
 }
 ```
 
-## Add User to Workspace
+## <mark>Add User to Workspace</mark>
 
 ### **Endpoint**
 
