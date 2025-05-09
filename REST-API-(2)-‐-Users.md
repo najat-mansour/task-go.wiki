@@ -1,5 +1,3 @@
-# Users
-
 ## <mark>Registration (Sign Up)</mark>
 
 ### **Endpoint**
@@ -157,15 +155,19 @@ GET /task-go/v1/users
 ```json
 [
     {
-        "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
-        "username": "najat-mansour",
-        "email": "mansournajat7@gmail.com",
-        "firstName": "Najat",
-        "lastName": "Mansour",
-        "birthdate": "2003-01-28",
-        "gender": "FEMALE",
-        "createdAt": "2025-04-28 13:30:22",
-        "app_rate": 5
+      "username": "najat-mansour",
+      "firstName": "Najat",
+      "lastName": "Mansour",
+      "email": "mansournajat7@gmail.com",
+      "birthdate": "2003-01-28",
+      "gender": "FEMALE",
+      "address": {
+        "country": "Palestine",
+        "city": "Nablus",
+        "town": "",
+        "street": ""
+      },
+      "app_rate": 5
     },
     ...
 ]
@@ -205,15 +207,19 @@ GET /task-go/v1/users/id/{userId}
 
 ```json
 {
-    "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
-    "username": "najat-mansour",
-    "email": "mansournajat7@gmail.com",
-    "firstName": "Najat",
-    "lastName": "Mansour",
-    "birthdate": "2003-01-28",
-    "gender": "FEMALE",
-    "createdAt": "2025-04-28 13:30:22",
-    "app_rate": 5
+  "username": "najat-mansour",
+  "firstName": "Najat",
+  "lastName": "Mansour",
+  "email": "mansournajat7@gmail.com",
+  "birthdate": "2003-01-28",
+  "gender": "FEMALE",
+  "address": {
+    "country": "Palestine",
+    "city": "Nablus",
+    "town": "",
+    "street": ""
+  },
+  "app_rate": 5
 }
 ```
 
@@ -259,15 +265,19 @@ GET /task-go/v1/users/username/{username}
 
 ```json
 {
-    "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
-    "username": "najat-mansour",
-    "email": "mansournajat7@gmail.com",
-    "firstName": "Najat",
-    "lastName": "Mansour",
-    "birthdate": "2003-01-28",
-    "gender": "FEMALE",
-    "createdAt": "2025-04-28 13:30:22",
-    "app_rate": 5
+  "username": "najat-mansour",
+  "firstName": "Najat",
+  "lastName": "Mansour",
+  "email": "mansournajat7@gmail.com",
+  "birthdate": "2003-01-28",
+  "gender": "FEMALE",
+  "address": {
+    "country": "Palestine",
+    "city": "Nablus",
+    "town": "",
+    "street": ""
+  },
+  "app_rate": 5
 }
 ```
 
@@ -313,15 +323,19 @@ GET /task-go/v1/users/email/{email}
 
 ```json
 {
-    "id": "d616abae-ab45-4d55-b996-7bc63f8f4c0c",
-    "username": "najat-mansour",
-    "email": "mansournajat7@gmail.com",
-    "firstName": "Najat",
-    "lastName": "Mansour",
-    "birthdate": "2003-01-28",
-    "gender": "FEMALE",
-    "createdAt": "2025-04-28 13:30:22",
-    "app_rate": 5
+  "username": "najat-mansour",
+  "firstName": "Najat",
+  "lastName": "Mansour",
+  "email": "mansournajat7@gmail.com",
+  "birthdate": "2003-01-28",
+  "gender": "FEMALE",
+  "address": {
+    "country": "Palestine",
+    "city": "Nablus",
+    "town": "",
+    "street": ""
+  },
+  "app_rate": 5
 }
 ```
 
