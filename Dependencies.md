@@ -1,5 +1,5 @@
 | **Dependency**                 | **Purpose**                                                    |
-| ------------------------------ | -------------------------------------------------------------- |
+|--------------------------------|----------------------------------------------------------------|
 | `spring-boot-starter-web`      | Building a RESTful API                                         |
 | `spring-boot-starter-test`     | Using Unit Testing                                             |
 | `spring-boot-devtools`         | Enables hot swapping and developer-friendly features           |
@@ -9,3 +9,4 @@
 | `mapstruct`                    | Maps between Entities and DTOs                                 |
 | `spring-boot-starter-actuator` | Provides production-ready features like monitoring and metrics |
 | `spring-boot-starter-log4j2`   | Uses Log4j2 for logging instead of the default Logback         |
+| `jakarta.validation-api`       | Uses the validation annotations                                |
