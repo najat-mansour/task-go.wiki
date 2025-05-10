@@ -3,7 +3,7 @@
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces/{workspaceId}/groups
+POST /task-go/v1/workspaces/{workspaceId}/groups/
 ```
 
 ### **Request Headers**
@@ -200,31 +200,38 @@ GET /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
 
 ```json
 {
-  "id": "b2e7129b-124f-4e9e-a52c-e1c215ff21a2",
+  "id": "group-uuid",
   "name": "Development Team",
+  "color": "#123456",
   "description": "Handles all development tasks",
-  "createdAt": "2025-04-28T14:00:00",
   "tasks": [
     {
-      "id": "t1",
-      "title": "Setup project",
+      "id": "task-uuid",
+      "name": "Setup project",
       "description": "Initialize Git repo and base structure",
+      "status": "NOT_STARTED",
+      "priority": "HIGH",
+      "starting_timestamp": "2025-05-01 10:00:00",
+      "ending_timestamp": "2025-05-02 18:00:00",
       "owner": {
-        "id": "u1",
+        "id": "user-uuid",
         "username": "najat-mansour",
         "firstName": "Najat",
-        "lastName": "Mansour"
+        "lastName": "Mansour",
+        "image_url": "https://example.com/image.jpg"
       },
       "subtasks": [
         {
-          "id": "st1",
-          "title": "Create GitHub repo",
-          "description": "Set up the GitHub repository"
-        },
-        ...
+          "id": "subtask-uuid",
+          "name": "Create GitHub repo",
+          "description": "Set up the GitHub repository",
+          "status": "NOT_STARTED",
+          "priority": "MEDIUM",
+          "starting_timestamp": "2025-05-01 11:00:00",
+          "ending_timestamp": "2025-05-01 12:00:00"
+        }
       ]
-    },
-    ...
+    }
   ]
 }
 ```
