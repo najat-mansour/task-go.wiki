@@ -3,7 +3,7 @@
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}/subtasks
+POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}/subtasks/
 ```
 
 ### **Path Parameters**
@@ -29,8 +29,8 @@ POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}/subtas
   "description": "Set up the GitHub repository",
   "status": "NOT_STARTED",
   "priority": "MEDIUM",
-  "starting_timestamp": "2025-05-01T11:00:00",
-  "ending_timestamp": "2025-05-01T12:00:00"
+  "starting_timestamp": "2025-05-01 11:00:00",
+  "ending_timestamp": "2025-05-01 12:00:00"
 }
 ```
 
@@ -91,8 +91,8 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}/subta
   "description": "Updated sub-task description.",
   "status": "IN_PROGRESS",
   "priority": "HIGH",
-  "starting_timestamp": "2025-05-01T12:30:00",
-  "ending_timestamp": "2025-05-01T13:30:00"
+  "starting_timestamp": "2025-05-01 12:30:00",
+  "ending_timestamp": "2025-05-01 13:30:00"
 }
 ```
 > Fields are optional. Send only what needs to be updated.
@@ -108,8 +108,8 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}/subta
   "description": "Updated sub-task description.",
   "status": "IN_PROGRESS",
   "priority": "HIGH",
-  "starting_timestamp": "2025-05-01T12:30:00",
-  "ending_timestamp": "2025-05-01T13:30:00"
+  "starting_timestamp": "2025-05-01 12:30:00",
+  "ending_timestamp": "2025-05-01 13:30:00"
 }
 ```
 
@@ -212,8 +212,8 @@ GET /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}/subtask
   "description": "Set up the GitHub repository",
   "status": "NOT_STARTED",
   "priority": "MEDIUM",
-  "starting_timestamp": "2025-05-01T11:00:00",
-  "ending_timestamp": "2025-05-01T12:00:00"
+  "starting_timestamp": "2025-05-01 11:00:00",
+  "ending_timestamp": "2025-05-01 12:00:00"
 }
 ```
 
