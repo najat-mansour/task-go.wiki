@@ -3,7 +3,7 @@
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks
+POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/
 ```
 
 ### **Path Parameters**
@@ -27,8 +27,8 @@ POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks
   "description": "Initialize Git repo and base structure",
   "status": "NOT_STARTED",
   "priority": "HIGH",
-  "starting_timestamp": "2025-05-01T10:00:00",
-  "ending_timestamp": "2025-05-02T18:00:00",
+  "starting_timestamp": "2025-05-01 10:00:00",
+  "ending_timestamp": "2025-05-02 18:00:00",
   "ownerId": "user-uuid"
 }
 ```
@@ -89,8 +89,8 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
   "description": "Updated task description.",
   "status": "IN_PROGRESS",
   "priority": "MEDIUM",
-  "starting_timestamp": "2025-05-01T12:00:00",
-  "ending_timestamp": "2025-05-02T20:00:00"
+  "starting_timestamp": "2025-05-01 12:00:00",
+  "ending_timestamp": "2025-05-02 20:00:00"
 }
 ```
 > Fields are optional. Send only what needs to be updated.
@@ -224,8 +224,8 @@ GET /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
       "description": "Set up the GitHub repository",
       "status": "NOT_STARTED",
       "priority": "MEDIUM",
-      "starting_timestamp": "2025-05-01T11:00:00",
-      "ending_timestamp": "2025-05-01T12:00:00"
+      "starting_timestamp": "2025-05-01 11:00:00",
+      "ending_timestamp": "2025-05-01 12:00:00"
     }
   ]
 }
