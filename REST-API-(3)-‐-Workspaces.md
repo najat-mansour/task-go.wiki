@@ -3,7 +3,7 @@
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces
+POST /task-go/v1/workspaces/
 ```
 
 ### **Headers**
@@ -110,7 +110,7 @@ PATCH /task-go/v1/workspaces/{workspaceId}
 ### **Endpoint**
 
 ```http
-GET /task-go/v1/users/{userId}/workspaces
+GET /task-go/v1/users/{userId}/workspaces/
 ```
 
 ### **Path Parameter**
@@ -156,8 +156,8 @@ GET /task-go/v1/users/{userId}/workspaces
           "description": "Initialize Git repo and base structure",
           "status": "NOT_STARTED",
           "priority": "HIGH",
-          "starting_timestamp": "2025-05-01T10:00:00",
-          "ending_timestamp": "2025-05-02T18:00:00",
+          "starting_timestamp": "2025-05-01 10:00:00",
+          "ending_timestamp": "2025-05-02 18:00:00",
           "owner": {
             "id": "user-uuid",
             "username": "najat-mansour",
@@ -172,8 +172,8 @@ GET /task-go/v1/users/{userId}/workspaces
               "description": "Set up the GitHub repository",
               "status": "NOT_STARTED",
               "priority": "MEDIUM",
-              "starting_timestamp": "2025-05-01T11:00:00",
-              "ending_timestamp": "2025-05-01T12:00:00"
+              "starting_timestamp": "2025-05-01 11:00:00",
+              "ending_timestamp": "2025-05-01 12:00:00"
             }
           ]
         }
@@ -250,8 +250,8 @@ GET /task-go/v1/workspaces/{workspaceId}
           "description": "Initialize Git repo and base structure",
           "status": "NOT_STARTED",
           "priority": "HIGH",
-          "starting_timestamp": "2025-05-01T10:00:00",
-          "ending_timestamp": "2025-05-02T18:00:00",
+          "starting_timestamp": "2025-05-01 10:00:00",
+          "ending_timestamp": "2025-05-02 18:00:00",
           "owner": {
             "id": "user-uuid",
             "username": "najat-mansour",
@@ -266,8 +266,8 @@ GET /task-go/v1/workspaces/{workspaceId}
               "description": "Set up the GitHub repository",
               "status": "NOT_STARTED",
               "priority": "MEDIUM",
-              "starting_timestamp": "2025-05-01T11:00:00",
-              "ending_timestamp": "2025-05-01T12:00:00"
+              "starting_timestamp": "2025-05-01 11:00:00",
+              "ending_timestamp": "2025-05-01 12:00:00"
             }
           ]
         }
