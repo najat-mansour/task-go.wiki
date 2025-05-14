@@ -83,9 +83,7 @@ PATCH /task-go/v1/workspaces/{workspaceId}
 
 ```json
 {
-  "id": "workspace-uuid",
-  "name": "Updated Workspace Name",
-  "description": "Updated workspace description."
+"message": "Workspace updated successfully."
 }
 ```
 
