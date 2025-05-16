@@ -3,7 +3,7 @@
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces/{workspaceId}/groups/
+POST /task-go/v1/workspaces/{workspaceId}/groups
 ```
 
 ### **Request Headers**
