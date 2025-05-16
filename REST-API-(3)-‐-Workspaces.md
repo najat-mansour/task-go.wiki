@@ -344,7 +344,7 @@ DELETE /task-go/v1/workspaces/{workspaceId}
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces/{workspaceId}/users
+POST /task-go/v1/workspaces/{workspaceId}/contributors
 ```
 
 ### **Path Parameter**
@@ -363,13 +363,13 @@ POST /task-go/v1/workspaces/{workspaceId}/users
 
 ```json
 {
-  "userId": "user-id-to-add"
+  "contributorId": "user-id-to-add"
 }
 ```
 
 ### **Responses**
 
-#### ✅ 200 OK
+#### ✅ 201 Created
 
 ```json
 {
@@ -406,5 +406,68 @@ POST /task-go/v1/workspaces/{workspaceId}/users
 ```json
 {
   "error": "User is already a member of this workspace."
+}
+```
+
+## <mark>Delete User from Workspace</mark>
+
+### **Endpoint**
+
+```http
+DELETE /task-go/v1/workspaces/{workspaceId}/contributors/{contributorId}
+```
+
+### **Path Parameter**
+
+| Parameter       | Description                |
+|-----------------|----------------------------|
+| `workspaceId`   | UUID of the workspace      |
+| `contributorId` | UUID of the user to remove |
+
+### **Headers**
+
+| Header        | Value          |
+| ------------- | -------------- |
+| Authorization | Bearer `{JWT}` |
+
+### **Responses**
+
+#### ✅ 204 No Content
+
+```json
+{
+  "message": "User deleted from workspace successfully."
+}
+```
+
+####  ️⚠️ 400 Bad Request – Mismatching
+
+```json
+{
+  "error": "The user is not a member of this workspace."
+}
+```
+
+#### 🔐 401 Unauthorized
+
+```json
+{
+  "error": "Unauthorized. Token missing or invalid."
+}
+```
+
+#### ❌ 404 Not Found – Workspace
+
+```json
+{
+  "error": "Workspace not found."
+}
+```
+
+#### ❌ 404 Not Found – User
+
+```json
+{
+  "error": "User not found."
 }
 ```
