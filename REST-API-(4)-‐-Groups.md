@@ -66,7 +66,7 @@ POST /task-go/v1/workspaces/{workspaceId}/groups/
 ### **Endpoint**
 
 ```http
-PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
+PATCH /task-go/v1/workspaces/groups/{groupId}
 ```
 
 ### **Request Headers**
@@ -79,7 +79,6 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
 
 | Parameter     | Type   | Description           |
 | ------------- | ------ | --------------------- |
-| `workspaceId` | string | UUID of the workspace |
 | `groupId`     | string | UUID of the group     |
 
 ### **Request Body**
@@ -122,7 +121,7 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
 
 ```json
 {
-  "error": "Group not found in workspace."
+  "error": "Group not found."
 }
 ```
 
@@ -131,7 +130,7 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
 ### **Endpoint**
 
 ```http
-DELETE /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
+DELETE /task-go/v1/workspaces/groups/{groupId}
 ```
 
 ### **Request Headers**
@@ -144,7 +143,6 @@ DELETE /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
 
 | Parameter     | Type   | Description           |
 | ------------- | ------ | --------------------- |
-| `workspaceId` | string | UUID of the workspace |
 | `groupId`     | string | UUID of the group     |
 
 ### **Possible Responses**
@@ -178,7 +176,7 @@ DELETE /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
 ### **Endpoint**
 
 ```http
-GET /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
+GET /task-go/v1/workspaces/groups/{groupId}
 ```
 
 ### **Request Headers**
@@ -191,7 +189,6 @@ GET /task-go/v1/workspaces/{workspaceId}/groups/{groupId}
 
 | Parameter     | Type   | Description           |
 | ------------- | ------ | --------------------- |
-| `workspaceId` | string | UUID of the workspace |
 | `groupId`     | string | UUID of the group     |
 
 ### **Possible Responses**
