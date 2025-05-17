@@ -33,12 +33,12 @@
 | name        | VARCHAR(255) |                        |
 | description | TEXT         |                        |
 
-#### <mark>workspaces_users</mark>
-| Field         | Data Type     | Notes                        |
-| ------------- |---------------| ---------------------------- |
-| id            | VARCHAR(255)  | Primary Key (UUID)           |
-| workspace_id  | VARCHAR(255)  | Foreign Key → workspaces(id) |
-| user_id       | VARCHAR(255)  | Foreign Key → users(id)      |
+#### <mark>workspaces_viewers</mark>
+| Field        | Data Type     | Notes                        |
+|--------------|---------------| ---------------------------- |
+| id           | VARCHAR(255)  | Primary Key (UUID)           |
+| workspace_id | VARCHAR(255)  | Foreign Key → workspaces(id) |
+| viewer_id    | VARCHAR(255)  | Foreign Key → users(id)      |
 
 #### <mark>groups</mark>
 | Field       | Data Type      | Notes                        |
@@ -76,4 +76,4 @@
 | ending_timestamp    | DATETIME                                               |                                 |
 
 ### <u>ERD (Entity Relational Diagram)</u>
-<img src="https://i.postimg.cc/sD5C8R3C/ERD.png" alt="ERD"/>
+<img src="https://i.postimg.cc/NFGqrdKC/ERD.png" alt="ERD"/>
