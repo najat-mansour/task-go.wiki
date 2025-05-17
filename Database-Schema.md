@@ -27,9 +27,9 @@
 
 #### <mark>workspaces</mark>
 | Field       | Data Type    | Notes                  |
-| ----------- |--------------| ---------------------- |
+|-------------|--------------| ---------------------- |
 | id          | VARCHAR(255) | Primary Key (UUID)     |
-| user_id     | VARCHAR(255) | Foreign Key → users(id)|
+| owner_id    | VARCHAR(255) | Foreign Key → users(id)|
 | name        | VARCHAR(255) |                        |
 | description | TEXT         |                        |
 
@@ -50,18 +50,18 @@
 | description | TEXT           |                              |
 
 #### <mark>tasks</mark>
-| Field               | Data Type                                              | Notes                           |
-| ------------------- |--------------------------------------------------------| ------------------------------- |
-| id                  | VARCHAR(255)                                           | Primary Key (UUID)              |
-| group_id            | VARCHAR(255)                                           | Foreign Key → groups(id)        |
-| name                | VARCHAR(255)                                           |                                 |
-| description         | TEXT                                                   |                                 |
-| status              | ENUM('NOT_STARTED','IN_PROGRESS','PENDING','FINISHED') | Default 'NOT_STARTED'           |
-| priority            | ENUM('HIGH','MEDIUM','LOW')                            | Default 'LOW'                   |
-| starting_timestamp  | DATETIME                                               |                                 |
-| ending_timestamp    | DATETIME                                               |                                 |
-| owner_id            | VARCHAR(255)                                           | Foreign Key → users(id)         |
-| is_favorite         | BOOLEAN                                                | Default false                   |
+| Field              | Data Type                                              | Notes                           |
+|--------------------|--------------------------------------------------------| ------------------------------- |
+| id                 | VARCHAR(255)                                           | Primary Key (UUID)              |
+| group_id           | VARCHAR(255)                                           | Foreign Key → groups(id)        |
+| name               | VARCHAR(255)                                           |                                 |
+| description        | TEXT                                                   |                                 |
+| status             | ENUM('NOT_STARTED','IN_PROGRESS','PENDING','FINISHED') | Default 'NOT_STARTED'           |
+| priority           | ENUM('HIGH','MEDIUM','LOW')                            | Default 'LOW'                   |
+| starting_timestamp | DATETIME                                               |                                 |
+| ending_timestamp   | DATETIME                                               |                                 |
+| assigned_to_id     | VARCHAR(255)                                           | Foreign Key → users(id)         |
+| is_favorite        | BOOLEAN                                                | Default false                   |
 
 #### <mark>sub_tasks</mark>
 | Field               | Data Type                                              | Notes                           |
@@ -76,4 +76,4 @@
 | ending_timestamp    | DATETIME                                               |                                 |
 
 ### <u>ERD (Entity Relational Diagram)</u>
-<img src="https://i.postimg.cc/TPZ9PLc6/ERD.png" alt="ERD"/>
+<img src="https://i.postimg.cc/sD5C8R3C/ERD.png" alt="ERD"/>
