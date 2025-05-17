@@ -3,14 +3,13 @@
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/
+POST /task-go/v1/workspaces/groups/{groupId}/tasks
 ```
 
 ### **Path Parameters**
 
 | Parameter     | Description                         |
 | ------------- | ----------------------------------- |
-| `workspaceId` | UUID of the workspace to be managed |
 | `groupId`     | UUID of the group to be managed     |
 
 ### **Headers**
@@ -64,15 +63,13 @@ POST /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/
 ### **Endpoint**
 
 ```http
-PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
+PATCH /task-go/v1/workspaces/groups/tasks/{taskId}
 ```
 
 ### **Path Parameters**
 
 | Parameter     | Description                         |
 | ------------- | ----------------------------------- |
-| `workspaceId` | UUID of the workspace to be managed |
-| `groupId`     | UUID of the group to be managed     |
 | `taskId`      | UUID of the task to be managed      |
 
 ### **Headers**
@@ -132,15 +129,13 @@ PATCH /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
 ### **Endpoint**
 
 ```http
-DELETE /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
+DELETE /task-go/v1/workspaces/groups/tasks/{taskId}
 ```
 
 ### **Path Parameters**
 
 | Parameter     | Description                         |
 | ------------- | ----------------------------------- |
-| `workspaceId` | UUID of the workspace to be managed |
-| `groupId`     | UUID of the group to be managed     |
 | `taskId`      | UUID of the task to be managed      |
 
 ### **Headers**
@@ -180,15 +175,13 @@ DELETE /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
 ### **Endpoint**
 
 ```http
-GET /task-go/v1/workspaces/{workspaceId}/groups/{groupId}/tasks/{taskId}
+GET /task-go/v1/workspaces/groups/tasks/{taskId}
 ```
 
 ### **Path Parameters**
 
 | Parameter     | Description                         |
 | ------------- | ----------------------------------- |
-| `workspaceId` | UUID of the workspace to be managed |
-| `groupId`     | UUID of the group to be managed     |
 | `taskId`      | UUID of the task to be managed      |
 
 ### **Headers**
