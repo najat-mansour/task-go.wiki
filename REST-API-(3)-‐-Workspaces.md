@@ -133,13 +133,12 @@ GET /task-go/v1/users/{userId}/workspaces/
   "id": "workspace-uuid",
   "name": "My Workspace",
   "description": "This is my main project workspace.",
-  "members": [
+  "viewers": [
     {
       "id": "user-uuid",
       "username": "najat-mansour",
       "firstName": "Najat",
-      "lastName": "Mansour",
-      "image_url": "https://example.com/image.jpg"
+      "lastName": "Mansour"
     }
   ],
   "groups": [
@@ -155,14 +154,14 @@ GET /task-go/v1/users/{userId}/workspaces/
           "description": "Initialize Git repo and base structure",
           "status": "NOT_STARTED",
           "priority": "HIGH",
-          "starting_timestamp": "2025-05-01 10:00:00",
-          "ending_timestamp": "2025-05-02 18:00:00",
-          "owner": {
+          "startingTimestamp": "2025-05-01T10:00:00",
+          "endingTimestamp": "2025-05-02T18:00:00",
+          "isFavorite": false,
+          "assignedTo": {
             "id": "user-uuid",
             "username": "najat-mansour",
             "firstName": "Najat",
-            "lastName": "Mansour",
-            "image_url": "https://example.com/image.jpg"
+            "lastName": "Mansour"
           },
           "subtasks": [
             {
@@ -171,8 +170,8 @@ GET /task-go/v1/users/{userId}/workspaces/
               "description": "Set up the GitHub repository",
               "status": "NOT_STARTED",
               "priority": "MEDIUM",
-              "starting_timestamp": "2025-05-01 11:00:00",
-              "ending_timestamp": "2025-05-01 12:00:00"
+              "startingTimestamp": "2025-05-01T11:00:00",
+              "endingTimestamp": "2025-05-01T12:00:00"
             }
           ]
         }
@@ -232,8 +231,7 @@ GET /task-go/v1/workspaces/{workspaceId}
       "id": "user-uuid",
       "username": "najat-mansour",
       "firstName": "Najat",
-      "lastName": "Mansour",
-      "image_url": "https://example.com/image.jpg"
+      "lastName": "Mansour"
     }
   ],
   "groups": [
@@ -249,14 +247,14 @@ GET /task-go/v1/workspaces/{workspaceId}
           "description": "Initialize Git repo and base structure",
           "status": "NOT_STARTED",
           "priority": "HIGH",
-          "starting_timestamp": "2025-05-01 10:00:00",
-          "ending_timestamp": "2025-05-02 18:00:00",
-          "owner": {
+          "startingTimestamp": "2025-05-01T10:00:00",
+          "endingTimestamp": "2025-05-02T18:00:00",
+          "isFavorite": false,
+          "assignedTo": {
             "id": "user-uuid",
             "username": "najat-mansour",
             "firstName": "Najat",
-            "lastName": "Mansour",
-            "image_url": "https://example.com/image.jpg"
+            "lastName": "Mansour"
           },
           "subtasks": [
             {
@@ -265,8 +263,8 @@ GET /task-go/v1/workspaces/{workspaceId}
               "description": "Set up the GitHub repository",
               "status": "NOT_STARTED",
               "priority": "MEDIUM",
-              "starting_timestamp": "2025-05-01 11:00:00",
-              "ending_timestamp": "2025-05-01 12:00:00"
+              "startingTimestamp": "2025-05-01T11:00:00",
+              "endingTimestamp": "2025-05-01T12:00:00"
             }
           ]
         }
