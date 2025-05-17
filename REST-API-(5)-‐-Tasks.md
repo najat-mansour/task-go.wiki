@@ -28,7 +28,7 @@ POST /task-go/v1/workspaces/groups/{groupId}/tasks
   "priority": "HIGH",
   "starting_timestamp": "2025-05-01 10:00:00",
   "ending_timestamp": "2025-05-02 18:00:00",
-  "ownerId": "user-uuid"
+  "assignedToId": "user-uuid"
 }
 ```
 
@@ -87,7 +87,8 @@ PATCH /task-go/v1/workspaces/groups/tasks/{taskId}
   "status": "IN_PROGRESS",
   "priority": "MEDIUM",
   "starting_timestamp": "2025-05-01 12:00:00",
-  "ending_timestamp": "2025-05-02 20:00:00"
+  "ending_timestamp": "2025-05-02 20:00:00",
+  "assignedToId": "user-uuid"
 }
 ```
 > Fields are optional. Send only what needs to be updated.
