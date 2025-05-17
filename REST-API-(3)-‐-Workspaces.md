@@ -344,7 +344,7 @@ DELETE /task-go/v1/workspaces/{workspaceId}
 ### **Endpoint**
 
 ```http
-POST /task-go/v1/workspaces/{workspaceId}/contributors
+POST /task-go/v1/workspaces/{workspaceId}/viewers
 ```
 
 ### **Path Parameter**
@@ -363,7 +363,7 @@ POST /task-go/v1/workspaces/{workspaceId}/contributors
 
 ```json
 {
-  "contributorId": "user-id-to-add"
+  "viewerId": "user-id-to-add"
 }
 ```
 
@@ -414,15 +414,15 @@ POST /task-go/v1/workspaces/{workspaceId}/contributors
 ### **Endpoint**
 
 ```http
-DELETE /task-go/v1/workspaces/{workspaceId}/contributors/{contributorId}
+DELETE /task-go/v1/workspaces/{workspaceId}/viewers/{viewerId}
 ```
 
 ### **Path Parameter**
 
-| Parameter       | Description                |
-|-----------------|----------------------------|
-| `workspaceId`   | UUID of the workspace      |
-| `contributorId` | UUID of the user to remove |
+| Parameter     | Description                |
+|---------------|----------------------------|
+| `workspaceId` | UUID of the workspace      |
+| `viewerId`    | UUID of the user to remove |
 
 ### **Headers**
 
