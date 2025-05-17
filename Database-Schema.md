@@ -60,8 +60,8 @@
 | priority           | ENUM('HIGH','MEDIUM','LOW')                            | Default 'LOW'                   |
 | starting_timestamp | DATETIME                                               |                                 |
 | ending_timestamp   | DATETIME                                               |                                 |
-| assigned_to_id     | VARCHAR(255)                                           | Foreign Key → users(id)         |
 | is_favorite        | BOOLEAN                                                | Default false                   |
+| assigned_to_id     | VARCHAR(255)                                           | Foreign Key → users(id)         |
 
 #### <mark>sub_tasks</mark>
 | Field               | Data Type                                              | Notes                           |
