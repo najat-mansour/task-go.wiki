@@ -16,7 +16,7 @@ POST /task-go/v1/workspaces/
 
 ```json
 {
-  "userId": "user-uuid",
+  "ownerId": "user-uuid",
   "name": "My Workspace",
   "description": "This is my main project workspace."
 }
