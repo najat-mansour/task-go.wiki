@@ -9,7 +9,7 @@ POST /task-go/v1/workspaces/
 ### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `{JWT}` |
 
 ### **Request Body**
@@ -59,13 +59,13 @@ PATCH /task-go/v1/workspaces/{workspaceId}
 ### **Path Parameter**
 
 | Parameter     | Description                     |
-| ------------- | ------------------------------- |
+|---------------|---------------------------------|
 | `workspaceId` | UUID of the workspace to update |
 
 ### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `{JWT}` |
 
 ### **Request Body**
@@ -104,24 +104,24 @@ PATCH /task-go/v1/workspaces/{workspaceId}
 }
 ```
 
-## <mark>Get All Workspaces for a User</mark>
+## <mark>Get All Workspaces for an Owner</mark>
 
 ### **Endpoint**
 
 ```http
-GET /task-go/v1/users/{userId}/workspaces/
+GET /task-go/v1/users/workspaces/owner/{ownerId}
 ```
 
 ### **Path Parameter**
 
 | Parameter | Description      |
-| --------- | ---------------- |
-| `userId`  | UUID of the user |
+|-----------|------------------|
+| `ownerId` | UUID of the user |
 
 ### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `{JWT}` |
 
 ### **Responses**
@@ -138,7 +138,18 @@ GET /task-go/v1/users/{userId}/workspaces/
       "id": "user-uuid",
       "username": "najat-mansour",
       "firstName": "Najat",
-      "lastName": "Mansour"
+      "lastName": "Mansour",
+      "email": "mansournajat7@gmail.com",
+      "birthdate": "2003-01-28",
+      "gender": "FEMALE",
+      "address": {
+        "country": "Palestine",
+        "city": "Nablus",
+        "town": "",
+        "street": ""
+      },
+      "createdAt": "2025-05-02T18:00:00",
+      "app_rate": 5
     }
   ],
   "groups": [
@@ -161,7 +172,18 @@ GET /task-go/v1/users/{userId}/workspaces/
             "id": "user-uuid",
             "username": "najat-mansour",
             "firstName": "Najat",
-            "lastName": "Mansour"
+            "lastName": "Mansour",
+            "email": "mansournajat7@gmail.com",
+            "birthdate": "2003-01-28",
+            "gender": "FEMALE",
+            "address": {
+              "country": "Palestine",
+              "city": "Nablus",
+              "town": "",
+              "street": ""
+            },
+            "createdAt": "2025-05-02T18:00:00",
+            "app_rate": 5
           },
           "subtasks": [
             {
@@ -189,11 +211,19 @@ GET /task-go/v1/users/{userId}/workspaces/
 }
 ```
 
-#### ❌ 404 Not Found
+#### ❌ 404 Not Found - User
 
 ```json
 {
   "error": "User not found."
+}
+```
+
+#### ❌ 404 Not Found - Workspaces
+
+```json
+{
+  "error": "No workspaces found for this user."
 }
 ```
 
@@ -208,13 +238,13 @@ GET /task-go/v1/workspaces/{workspaceId}
 ### **Path Parameter**
 
 | Parameter     | Description           |
-| ------------- | --------------------- |
+|---------------|-----------------------|
 | `workspaceId` | UUID of the workspace |
 
 ### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `{JWT}` |
 
 ### **Responses**
@@ -254,7 +284,18 @@ GET /task-go/v1/workspaces/{workspaceId}
             "id": "user-uuid",
             "username": "najat-mansour",
             "firstName": "Najat",
-            "lastName": "Mansour"
+            "lastName": "Mansour",
+            "email": "mansournajat7@gmail.com",
+            "birthdate": "2003-01-28",
+            "gender": "FEMALE",
+            "address": {
+              "country": "Palestine",
+              "city": "Nablus",
+              "town": "",
+              "street": ""
+            },
+            "createdAt": "2025-05-02T18:00:00",
+            "app_rate": 5
           },
           "subtasks": [
             {
@@ -302,13 +343,13 @@ DELETE /task-go/v1/workspaces/{workspaceId}
 ### **Path Parameter**
 
 | Parameter     | Description           |
-| ------------- | --------------------- |
+|---------------|-----------------------|
 | `workspaceId` | UUID of the workspace |
 
 ### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `{JWT}` |
 
 ### **Responses**
@@ -348,13 +389,13 @@ POST /task-go/v1/workspaces/{workspaceId}/viewers
 ### **Path Parameter**
 
 | Parameter     | Description           |
-| ------------- | --------------------- |
+|---------------|-----------------------|
 | `workspaceId` | UUID of the workspace |
 
 ### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `{JWT}` |
 
 ### **Request Body**
@@ -425,7 +466,7 @@ DELETE /task-go/v1/workspaces/{workspaceId}/viewers/{viewerId}
 ### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `{JWT}` |
 
 ### **Responses**
