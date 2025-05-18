@@ -60,16 +60,16 @@ POST /task-go/v1/users/
 PATCH /task-go/v1/users/{id}
 ```
 
-### **Request Headers**
+### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
-| Authorization | Bearer `<JWT>` |
+|---------------|----------------|
+| Authorization | Bearer `{JWT}` |
 
 ### **Path Parameters**
 
 | Parameter | Type   | Description                     |
-| --------- | ------ | ------------------------------- |
+|-----------|--------|---------------------------------|
 | `id`      | string | UUID of the user to be updated. |
 
 ### **Request Body**
@@ -90,6 +90,7 @@ PATCH /task-go/v1/users/{id}
   "app_rate": 5
 }
 ```
+
 > All fields are optional.
 
 ### **Possible Responses**
@@ -126,7 +127,7 @@ PATCH /task-go/v1/users/{id}
 }
 ```
 
-#### 🚫 404 Not Found
+#### ❌ 404 Not Found
 
 ```json
 {
@@ -142,10 +143,10 @@ PATCH /task-go/v1/users/{id}
 GET /task-go/v1/users/
 ```
 
-### **Request Headers**
+### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `<JWT>` |
 
 ### **Possible Responses**
@@ -154,24 +155,24 @@ GET /task-go/v1/users/
 
 ```json
 [
-    {
-      "id": "user-uuid",
-      "username": "najat-mansour",
-      "firstName": "Najat",
-      "lastName": "Mansour",
-      "email": "mansournajat7@gmail.com",
-      "birthdate": "2003-01-28",
-      "gender": "FEMALE",
-      "address": {
-        "country": "Palestine",
-        "city": "Nablus",
-        "town": "",
-        "street": ""
-      },
-      "createdAt": "2025-05-02 18:00:00",
-      "app_rate": 5
-    }
-  ]
+  {
+    "id": "user-uuid",
+    "username": "najat-mansour",
+    "firstName": "Najat",
+    "lastName": "Mansour",
+    "email": "mansournajat7@gmail.com",
+    "birthdate": "2003-01-28",
+    "gender": "FEMALE",
+    "address": {
+      "country": "Palestine",
+      "city": "Nablus",
+      "town": "",
+      "street": ""
+    },
+    "createdAt": "2025-05-02T18:00:00",
+    "app_rate": 5
+  }
+]
 ```
 
 #### 🔐 401 Unauthorized
@@ -190,16 +191,16 @@ GET /task-go/v1/users/
 GET /task-go/v1/users/id/{id}
 ```
 
-### **Request Headers**
+### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `<JWT>` |
 
 ### **Path Parameters**
 
 | Parameter | Type   | Description       |
-|-----------| ------ | ----------------- |
+|-----------|--------|-------------------|
 | `id`      | string | UUID of the user. |
 
 ### **Possible Responses**
@@ -221,7 +222,7 @@ GET /task-go/v1/users/id/{id}
     "town": "",
     "street": ""
   },
-  "createdAt": "2025-05-02 18:00:00",
+  "createdAt": "2025-05-02T18:00:00",
   "app_rate": 5
 }
 ```
@@ -250,16 +251,16 @@ GET /task-go/v1/users/id/{id}
 GET /task-go/v1/users/username/{username}
 ```
 
-### **Request Headers**
+### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `<JWT>` |
 
 ### **Path Parameters**
 
 | Parameter  | Type   | Description                   |
-| ---------- | ------ | ----------------------------- |
+|------------|--------|-------------------------------|
 | `username` | string | Username of the user to find. |
 
 ### **Possible Responses**
@@ -281,7 +282,7 @@ GET /task-go/v1/users/username/{username}
     "town": "",
     "street": ""
   },
-  "createdAt": "2025-05-02 18:00:00",
+  "createdAt": "2025-05-02T18:00:00",
   "app_rate": 5
 }
 ```
@@ -310,16 +311,16 @@ GET /task-go/v1/users/username/{username}
 GET /task-go/v1/users/email/{email}
 ```
 
-### **Request Headers**
+### **Headers**
 
 | Header        | Value          |
-| ------------- | -------------- |
+|---------------|----------------|
 | Authorization | Bearer `<JWT>` |
 
 ### **Path Parameters**
 
 | Parameter | Type   | Description        |
-| --------- | ------ | ------------------ |
+|-----------|--------|--------------------|
 | `email`   | string | Email of the user. |
 
 ### **Possible Responses**
@@ -341,7 +342,7 @@ GET /task-go/v1/users/email/{email}
     "town": "",
     "street": ""
   },
-  "createdAt": "2025-05-02 18:00:00",
+  "createdAt": "2025-05-02T18:00:00",
   "app_rate": 5
 }
 ```
