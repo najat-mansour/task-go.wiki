@@ -70,7 +70,7 @@ GET /task-go/v1/auth/email-verification/{email}
 ### **Endpoint**
 
 ```http
-GET /task-go/v1/auth/forgot-password/{username}
+GET /task-go/v1/auth/new-password/{username}
 ```
 
 ### **Path Parameters**
