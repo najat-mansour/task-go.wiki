@@ -183,6 +183,14 @@ GET /task-go/v1/users/
 }
 ```
 
+#### ❌ 404 Not Found
+
+```json
+{
+  "error": "No users found."
+}
+```
+
 ## <mark>Get User by ID</mark>
 
 ### **Endpoint**
