@@ -15,4 +15,5 @@
 | `spring-boot-starter-thymeleaf`                                           | Sending HTML emails using Thymeleaf templates              |
 | `jjwt-api`<br>`jjwt-impl`<br>`jjwt-jackson`                               | JWT-based authentication                                   |
 | `springdoc-openapi-starter-webmvc-ui`<br>`spring-boot-starter-validation` | Adding OpenAPI / Swagger API Documentation                 |
-| `spring-boot-starter-aop`                                                 | Adding Logging Aspect                                      |_
+| `spring-boot-starter-aop`                                                 | Adding Logging Aspect                                      |
+| `spring-boot-starter-data-redis`<br>`spring-boot-starter-cache`           | Adding Caching using Redis                                 |
