@@ -26,6 +26,10 @@
     * `AuthTokenFilter`
 * **aspects**
     * `LoggingAspect`  
+* **events**
+    * Different Types of Events to be Published.    
+* **listeners**
+    * `CacheEvictionListener`
 
 ### <u>Test Code</u>
 * **Testing Repositories** using `DataJpaTest`.
